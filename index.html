@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spineside</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1f1d1a;
+      --muted: #615b52;
+      --accent: #7a4b2a;
+      --border: #e6dfd5;
+      --highlight-bg: #f3ede4;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141210;
+        --card: #1d1a17;
+        --text: #f1ece4;
+        --muted: #b3aa9c;
+        --accent: #d99b66;
+        --border: #332d27;
+        --highlight-bg: #26211c;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .nav-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 3.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0 0 0.35rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 1.75rem;
+    }
+
+    .highlights {
+      background: var(--highlight-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      margin: 0 0 0.65rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 0.75rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.25rem 0 0.5rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <span class="brand">Spineside</span>
+      <span style="color: var(--muted); font-size: 0.9rem;">Privacy Policy</span>
+    </div>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">How Spineside handles, stores, syncs, and protects your data on iOS and macOS.</p>
+    <p class="meta">Last Updated: December 20, 2026</p>
+
+    <section class="highlights">
+      <h2>At a Glance</h2>
+      <ul>
+        <li>No third-party ad networks, data brokers, or cross-app tracking.</li>
+        <li>Your reading library is stored locally on your device and optionally syncs privately through your own Apple iCloud account.</li>
+        <li>On-device AI uses Apple Intelligence locally; external AI servers and Hermes Agent endpoints are strictly opt-in.</li>
+        <li>You can permanently delete your account and local app data at any time.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>Spineside (formerly prototyped as OpenShelf) is a virtual bookshelf app for iOS and macOS designed to keep your reading library private and under your control. This Privacy Policy explains what information the app processes, where it is stored, when requests leave your device, and how you can manage or delete your data.</p>
+      <p>We do not sell your personal information, include third-party advertising SDKs, or track you across other companies&rsquo; apps or websites.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information You Provide &amp; Account Data</h2>
+      <p>You can use Spineside locally as a guest or create an account using Sign in with Apple or email.</p>
+      <ul>
+        <li><strong>Profile details:</strong> display name, username/handle, optional bio, reading goal, and optional profile avatar photo.</li>
+        <li><strong>Sign-in credentials:</strong> Sign in with Apple identifiers or locally hashed email credentials are stored in your device&rsquo;s encrypted Apple Keychain / iCloud Keychain.</li>
+        <li><strong>Library &amp; app data:</strong> books, shelves, ratings, reviews, reading logs, quotes, reading challenges, Goodreads CSV imports, EPUB files you import, custom book cover/spine artwork, wood/shelf preferences, and shelf prop state.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Local Storage &amp; iCloud Sync</h2>
+      <p>Your library is stored locally on your device using Apple SwiftData. When iCloud Sync is enabled, your library and preferences sync privately through your personal Apple iCloud / CloudKit database and encrypted iCloud Keychain.</p>
+      <p>Spineside does not operate a central server database holding your private reading history and cannot view the contents of your private iCloud container.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Camera &amp; Photo Library</h2>
+      <p>Camera and photo library access are optional and used only when you initiate a feature that requires them:</p>
+      <ul>
+        <li><strong>Camera:</strong> scanning ISBN barcodes and capturing photos of physical book covers or spines.</li>
+        <li><strong>Photo Library:</strong> selecting an existing photo for a book cover, spine crop, bookshelf photo scan, or profile avatar.</li>
+        <li>Barcode scanning, image cropping, and visual spine/cover matching are performed on-device using Apple frameworks (such as Vision, Core Image, and Visual Intelligence). Images are sent off-device only if you explicitly run an action against an external AI server you configured.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Book Metadata &amp; Reference Lookups</h2>
+      <p>When you search for books, scan an ISBN, or look up cover and spine artwork, Spineside sends the book title, author, ISBN, or search query directly from your device to public catalogs and reference services, which may include:</p>
+      <ul>
+        <li>Open Library &amp; Internet Archive (book metadata, covers, public-domain texts)</li>
+        <li>Google Books API (book metadata, descriptions, thumbnails)</li>
+        <li>Wikipedia &amp; Wikimedia Commons (reference background and imagery)</li>
+        <li>Project Gutenberg / Gutendex (public-domain catalog lookup)</li>
+        <li>Apple iTunes Search API (ebook/audiobook artwork and catalog metadata)</li>
+        <li>DuckDuckGo (optional web reference search snippets)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. AI Features &amp; External Model Servers</h2>
+      <p>Spineside lets you choose how AI features run:</p>
+      <ul>
+        <li><strong>On-Device Apple Intelligence:</strong> runs locally on supported Apple devices without sending your prompts to third-party AI providers.</li>
+        <li><strong>User-Configured Local or Remote AI Servers (Optional):</strong> if you connect an OpenAI-compatible AI server or a Hermes Agent Gateway over your local network, VPN (such as Tailscale), or HTTPS URL, Spineside sends your prompts, relevant book or shelf context, and any images you submit for cover/spine processing directly to that URL.</li>
+        <li>Your explicit consent is requested before saving an external AI server. API keys you enter are stored locally in the Apple Keychain and are never sent to Spineside. You can disable or remove any configured server at any time in <strong>Settings &rarr; Custom AI Servers</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Analytics &amp; Tracking</h2>
+      <p>Spineside does not use third-party analytics SDKs, advertising identifiers, or cross-app tracking technologies. Standard crash or diagnostic reports are only collected if you opt in through your Apple device settings.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <p>Your data remains on your device and in your personal iCloud account for as long as you choose to keep it. You can permanently delete your account, stored credentials, and profile data directly in the app at <strong>Profile &rarr; Delete Account</strong>. You can also remove local data anytime by deleting the app and managing app storage in iOS or macOS iCloud settings.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Children&rsquo;s Privacy</h2>
+      <p>Spineside is not directed to children under 13 (or the minimum age required in your jurisdiction) and does not knowingly collect personal information from children.</p>
+    </section>
+
+    <section class="card">
+      <h2>10. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy as Spineside evolves. The &ldquo;Last Updated&rdquo; date at the top reflects the most recent revision.</p>
+      <p>If you have questions or requests regarding this Privacy Policy, contact us at <a href="mailto:gtdan98@agentmail.to">gtdan98@agentmail.to</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Copyright &copy; 2026 Spineside. All rights reserved.</span>
+    <span><a href="https://dcs102.github.io/openshelf/support.html">Support</a></span>
+  </footer>
+</body>
+</html>
